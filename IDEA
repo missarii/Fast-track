@@ -1,0 +1,27 @@
+Customer sits at restaurant
+           │
+           ▼
+     QR Code on Table
+           │
+           ▼
+ Opens Qlub Web Page
+(No app installation required)
+           │
+           ▼
+ Bill is fetched from POS
+           │
+           ▼
+Customer can:
+ • View bill
+ • Split bill
+ • Add tip
+ • Pay via Apple Pay / Google Pay / Card
+           │
+           ▼
+ Payment reaches restaurant
+           │
+           ▼
+POS is updated automatically
+           │
+           ▼
+Waiter receives payment notification

@@ -1,0 +1,924 @@
+# FastTrack — Smart Restaurant Reservation & Digital Dining Platform (MVP)
+
+## Product Vision
+
+**FastTrack** is a QR-based restaurant discovery, menu, and table reservation platform that connects customers with restaurants.
+
+The platform has **three independent portals**:
+
+1. 👤 Customer Portal
+2. 🍽️ Restaurant Owner Portal
+3. 🛠️ FastTrack Admin Portal
+
+The main concept:
+
+> Customers scan a restaurant QR code → view menu → check live table availability → reserve a table without needing an app.
+
+---
+
+# 1. FastTrack Landing Page
+
+When users open FastTrack:
+
+```
+              FASTTRACK
+
+   Smart Dining & Restaurant Reservation
+
+          [ Login ]
+
+          [ Sign Up ]
+
+          [ Scan QR Code ]
+```
+
+---
+
+# 2. Authentication System
+
+## Login
+
+Login page:
+
+```
+Email
+Password
+
+
+[ Login ]
+
+
+
+Login As:
+
+○ Customer
+
+○ Restaurant
+```
+
+Based on account type, redirect:
+
+```
+Customer Login
+        |
+        ▼
+Customer Dashboard
+
+
+Restaurant Login
+        |
+        ▼
+Restaurant Dashboard
+```
+
+---
+
+## Signup
+
+Registration options:
+
+```
+Create Account
+
+
+[ Customer ]
+
+[ Restaurant ]
+```
+
+---
+
+# 3. Customer Portal
+
+Customers can use FastTrack in two ways:
+
+## A. Without Login (QR Access)
+
+Customer scans restaurant QR:
+
+```
+Mobile Camera
+
+       |
+       ▼
+
+fasttrack.com/r/pizza-house
+```
+
+Open public restaurant page.
+
+No account required.
+
+Customer can:
+
+✅ View restaurant information
+✅ View food menu
+✅ View food images
+✅ View prices
+✅ View categories
+✅ View live table availability
+✅ Reserve table
+
+---
+
+## B. Logged-in Customer
+
+Customer Dashboard:
+
+```
+FastTrack
+
+
+Dashboard
+
+Restaurants
+
+My Reservations
+
+Profile
+
+Logout
+```
+
+---
+
+## Customer Features
+
+### Restaurant Discovery
+
+Browse:
+
+```
+Restaurant List
+
+
+🍕 Pizza House
+
+⭐ 4.8
+
+📍 Colombo
+
+[View]
+```
+
+---
+
+### Restaurant Menu
+
+Example:
+
+```
+Pizza House
+
+
+Pizza
+
+🍕 Chicken Pizza
+
+$12
+
+Available
+
+
+🍕 Cheese Pizza
+
+$10
+
+Available
+
+
+Drinks
+
+🥤 Cola
+
+$2
+```
+
+---
+
+### Live Table Reservation
+
+Customer sees restaurant floor map:
+
+```
+Restaurant Floor
+
+
+🟢 T1        🔴 T2
+
+
+🟡 T3        🟢 T4
+
+
+🟢 T5        🟢 T6
+
+
+
+Green  = Available
+
+Red    = Occupied
+
+Yellow = Reserved
+```
+
+Customer selects:
+
+```
+Table:
+T4
+
+
+Guests:
+2
+
+
+Date:
+16 July
+
+
+Time:
+7:30 PM
+
+
+[ Reserve ]
+```
+
+---
+
+# 4. Restaurant Owner Portal
+
+Restaurant owners register separately.
+
+Signup:
+
+```
+Restaurant Name
+
+Owner Name
+
+Email
+
+Phone
+
+Password
+
+Address
+
+Logo
+
+Cover Image
+
+
+[ Register Restaurant ]
+```
+
+After login:
+
+```
+Restaurant Dashboard
+```
+
+---
+
+# Restaurant Dashboard
+
+Sidebar:
+
+```
+Dashboard
+
+Food Management
+
+Tables
+
+Reservations
+
+QR Code
+
+Profile
+
+Logout
+```
+
+---
+
+# Dashboard Overview
+
+Show:
+
+```
+Today's Reservations
+
+12
+
+
+Available Tables
+
+8
+
+
+Occupied Tables
+
+5
+
+
+Menu Items
+
+45
+```
+
+---
+
+# 5. Food Management
+
+Restaurant owners manage their menu.
+
+## Add Food
+
+Form:
+
+```
+Food Image
+
+Food Name
+
+Description
+
+Category
+
+Price
+
+Availability
+
+
+[ Add Food ]
+```
+
+Example:
+
+```
+🍕 Chicken Pizza
+
+
+Category:
+Pizza
+
+
+Price:
+$12.99
+
+
+Status:
+Available
+```
+
+---
+
+Restaurant can:
+
+```
+View Foods
+
+Edit Food
+
+Delete Food
+
+Enable / Disable Food
+```
+
+---
+
+# 6. Live Table Management System
+
+Restaurant creates tables.
+
+Example:
+
+```
+Add Table
+
+
+Table Number:
+T1
+
+
+Capacity:
+4 People
+
+
+Position:
+X:100
+Y:200
+```
+
+---
+
+## Interactive Restaurant Floor Map
+
+Restaurant owner can drag and arrange tables:
+
+```
+--------------------------------
+
+Restaurant Floor
+
+
+🟢 T1          🟡 T2
+
+
+🔴 T3          🟢 T4
+
+
+🟢 T5          🔴 T6
+
+
+--------------------------------
+```
+
+---
+
+Table Status:
+
+```
+🟢 Available
+
+🔴 Occupied
+
+🟡 Reserved
+
+⚪ Disabled
+```
+
+---
+
+Restaurant can:
+
+✅ Add tables
+✅ Delete tables
+✅ Move table position
+✅ Change capacity
+✅ Change status manually
+
+---
+
+# 7. Reservation Management
+
+Restaurant receives bookings.
+
+Reservation table:
+
+| Customer | Table | Time | Guests | Status   |
+| -------- | ----- | ---- | ------ | -------- |
+| John     | T3    | 7PM  | 4      | Pending  |
+| Sarah    | T1    | 8PM  | 2      | Accepted |
+
+Actions:
+
+```
+Accept
+
+Reject
+
+Complete
+
+Cancel
+```
+
+---
+
+# 8. Restaurant QR Code System
+
+Every restaurant gets a unique QR code.
+
+Example:
+
+```
+Restaurant:
+
+Pizza House
+
+
+URL:
+
+https://fasttrack.com/r/pizza-house
+```
+
+---
+
+Restaurant Dashboard:
+
+Sidebar:
+
+```
+QR Code
+```
+
+Page:
+
+```
+Your Restaurant QR Code
+
+
+      ███████
+      ██ QR ██
+      ███████
+
+
+[Download PNG]
+
+[Download SVG]
+
+[Print QR]
+```
+
+---
+
+# 9. Public Restaurant Page
+
+URL:
+
+```
+fasttrack.com/r/{restaurantSlug}
+```
+
+Example:
+
+```
+fasttrack.com/r/pizza-house
+```
+
+---
+
+Page:
+
+```
+--------------------------------
+
+Pizza House
+
+⭐ 4.8
+
+📍 Colombo
+
+Open:
+10 AM - 11 PM
+
+
+MENU
+
+
+🍕 Pizza
+
+🍔 Burgers
+
+🥤 Drinks
+
+
+
+LIVE TABLE MAP
+
+
+
+🟢 T1
+
+🔴 T2
+
+🟢 T3
+
+
+
+[Reserve Table]
+
+--------------------------------
+```
+
+---
+
+# 10. FastTrack Admin Portal
+
+Temporary Admin Login:
+
+```
+Email:
+
+admin@fasttrack.com
+
+
+Password:
+
+admin123
+```
+
+---
+
+Admin Dashboard:
+
+Sidebar:
+
+```
+Dashboard
+
+Restaurants
+
+Users
+
+Reservations
+
+QR Codes
+
+Settings
+
+Logout
+```
+
+---
+
+# Admin Dashboard
+
+Statistics:
+
+```
+Registered Restaurants
+
+250
+
+
+Registered Users
+
+25,000
+
+
+Reservations
+
+120,000
+
+
+Food Items
+
+15,000
+```
+
+---
+
+# Restaurants Management
+
+Admin sees:
+
+```
+Restaurants
+
+
+Name
+
+Owner
+
+Email
+
+Phone
+
+Registered Date
+
+Status
+```
+
+Actions:
+
+```
+View
+
+Disable
+
+Delete
+```
+
+---
+
+# Users Management
+
+Separate section:
+
+```
+Users
+
+
+Name
+
+Email
+
+Phone
+
+Joined Date
+```
+
+Actions:
+
+```
+View
+
+Delete
+```
+
+---
+
+# QR Management
+
+Admin controls all restaurant QR codes.
+
+Example:
+
+| Restaurant  | QR |
+| ----------- | -- |
+| Pizza House | QR |
+| Burger Hub  | QR |
+| Sushi Bar   | QR |
+
+Actions:
+
+```
+Generate QR
+
+Download QR
+
+Regenerate QR
+```
+
+---
+
+# Database Design (MVP)
+
+## Users
+
+```
+_id
+
+name
+
+email
+
+password
+
+role
+
+CUSTOMER
+RESTAURANT
+ADMIN
+
+phone
+
+createdAt
+```
+
+---
+
+## Restaurants
+
+```
+_id
+
+ownerId
+
+restaurantName
+
+slug
+
+address
+
+phone
+
+logo
+
+coverImage
+
+qrCode
+
+createdAt
+```
+
+---
+
+## Foods
+
+```
+_id
+
+restaurantId
+
+name
+
+description
+
+image
+
+category
+
+price
+
+available
+```
+
+---
+
+## Tables
+
+```
+_id
+
+restaurantId
+
+tableNumber
+
+capacity
+
+positionX
+
+positionY
+
+status
+```
+
+---
+
+## Reservations
+
+```
+_id
+
+restaurantId
+
+tableId
+
+customerId
+
+guestName
+
+guestPhone
+
+date
+
+time
+
+guestCount
+
+status
+```
+
+---
+
+# FastTrack MVP Architecture
+
+```
+                 Customer
+
+                    |
+                    |
+
+              FastTrack API
+
+                    |
+
+ ------------------------------------------------
+
+ |                    |                         |
+
+Restaurant        Admin                  Database
+
+Dashboard         Panel                   
+
+ |
+
+
+Food Management
+
+Table Management
+
+QR Generator
+
+Reservation System
+```
+
+---
+
+# Future Features (After MVP)
+
+## Phase 2
+
+* Food ordering
+* Online payment
+* Kitchen display system
+* Waiter app
+* Live order tracking
+
+## Phase 3
+
+* AI food recommendations
+* Loyalty points
+* Restaurant analytics
+* Customer reviews
+* Multi-branch restaurant support
+
+## FastTrack Positioning
+
+**"Qlub + OpenTable + Digital Menu + Restaurant Management in one platform."**
+
+FastTrack is not only a QR payment system; it becomes a complete restaurant operating ecosystem.
+

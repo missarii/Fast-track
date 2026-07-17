@@ -1,0 +1,25 @@
+{
+  "name": "fasttrack-fullstack",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd fast-track && npm run dev",
+    "dev:backend": "node subserver/login.js",
+    "build": "cd fast-track && npm run build",
+    "start": "node server.js",
+    "install:all": "npm install && cd fast-track && npm install && cd ../subserver && npm install"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6",
+    "jsonwebtoken": "^9.0.2",
+    "prisma": "^5.22.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
